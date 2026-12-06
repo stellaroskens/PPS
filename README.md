@@ -1,2 +1,2 @@
 # PPS
-Precision Performance Proshop
+Players Edge Pro Shop
